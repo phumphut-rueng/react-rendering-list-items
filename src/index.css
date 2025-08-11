@@ -1,5 +1,8 @@
+@import "tailwindcss";
+
 :root {
-  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  /* font-family: kanit, Inter, Avenir, Helvetica, Arial, sans-serif; */
+  font-family: kanit, sans-serif;
   font-size: 16px;
   line-height: 24px;
   font-weight: 400;
@@ -13,4 +16,20 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   -webkit-text-size-adjust: 100%;
+}
+
+.App {
+  @apply w-full min-h-dvh bg-white text-black flex flex-col items-center py-16;
+}
+
+.card-container {
+  @apply flex px-3.5 py-5 rounded-xl gap-x-5 mb-20 shadow-[0px_4px_40px_0px_rgba(145,124,124,0.25)] hover:scale-110 transition delay-150 duration-300 ease-in-out cursor-pointer;
+}
+
+.genres-status {
+  @apply bg-[#EAAC99] rounded-xl ml-2 px-2 py-0.5 mb-2 flex items-center;
+}
+
+.card-detail {
+  @apply mb-4 text-xl font-normal;
 }

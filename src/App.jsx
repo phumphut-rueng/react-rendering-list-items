@@ -1,10 +1,12 @@
 import "./App.css";
+import MovieListWidget from "./components/MovieListWidget";
+import movies from "./data/movies";
 
 function App() {
   return (
     <div className="App">
       <section className="movie-list-section">
-        {/* Render Movie Lists Here */}
+        <MovieListWidget data={movies} />
       </section>
     </div>
   );
